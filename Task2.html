@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Development Task</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="Task2.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Web Project</h2>
+
+        <ul>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#todo">To-Do List</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <section class="card" id="contact">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+
+                    <input
+                        type="text"
+                        id="email"
+                        placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Enter subject">
+                </div>
+                <div class="form-group">
+                    <label for="messageText">Message</label>
+
+                    <textarea
+                        id="messageText"
+                        placeholder="Write your message">
+                    </textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    Submit
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+        <!-- To-Do List -->
+        <section class="card" id="todo">
+
+            <h2>Dynamic To-Do List</h2>
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="todoInput"
+                    placeholder="Enter a task">
+
+                <button class="add-btn" onclick="addTask()">
+                    Add Task
+                </button>
+
+            </div>
+
+            <ul id="todoList"></ul>
+
+        </section>
+        <!-- Image Gallery -->
+        <section class="card" id="gallery">
+
+            <h2>Dynamic Image Gallery</h2>
+
+            <div class="image-input">
+
+                <input
+                    type="text"
+                    id="imageInput"
+                    placeholder="Paste image URL">
+
+                <button class="add-btn" onclick="addImage()">
+                    Add Image
+                </button>
+
+            </div>
+            <div class="gallery" id="imageGallery">
+
+                <div class="gallery-item">
+
+                    <img
+                        src="https://picsum.photos/400/250?random=1"
+                        alt="Sample Image">
+
+                    <button
+                        class="remove-image"
+                        onclick="this.parentElement.remove()">
+                        X
+                    </button>
+
+                </div>
+                <div class="gallery-item">
+
+                    <img
+                        src="https://picsum.photos/400/250?random=2"
+                        alt="Sample Image">
+
+                    <button
+                        class="remove-image"
+                        onclick="this.parentElement.remove()">
+                        X
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- Project Information -->
+        <section class="card">
+
+            <h2>About This Project</h2>
+
+            <p>
+                This project demonstrates HTML, CSS and JavaScript
+                concepts including form validation, responsive design
+                and DOM manipulation.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>HTML Form</li>
+                <li>CSS Styling</li>
+                <li>JavaScript Validation</li>
+                <li>Flexbox</li>
+                <li>CSS Grid</li>
+                <li>Responsive Design</li>
+                <li>DOM Manipulation</li>
+                <li>Dynamic To-Do List</li>
+                <li>Dynamic Image Gallery</li>
+            </ul>
+
+        </section>
+
+    </div>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Web Development Project</p>
+    </footer>
+    <!-- JavaScript File -->
+    <script src="Task2.js"></script>
+
+</body>
+
+</html>
